@@ -1,0 +1,393 @@
+{
+  "slide_count": 13,
+  "media": [
+    [
+      "ppt/media/image.jpeg",
+      2831786,
+      "ffd8ffe000104a46"
+    ],
+    [
+      "ppt/media/image.png",
+      727011,
+      "89504e470d0a1a0a"
+    ],
+    [
+      "ppt/media/image2.jpeg",
+      458073,
+      "ffd8ffe000104a46"
+    ],
+    [
+      "ppt/media/image3.jpeg",
+      430186,
+      "ffd8ffe000104a46"
+    ],
+    [
+      "ppt/media/image2.png",
+      211279,
+      "89504e470d0a1a0a"
+    ],
+    [
+      "ppt/media/image3.png",
+      136654,
+      "89504e470d0a1a0a"
+    ],
+    [
+      "ppt/media/image4.png",
+      986906,
+      "89504e470d0a1a0a"
+    ],
+    [
+      "ppt/media/image4.jpeg",
+      2831786,
+      "ffd8ffe000104a46"
+    ],
+    [
+      "ppt/media/image5.png",
+      456900,
+      "89504e470d0a1a0a"
+    ]
+  ],
+  "preview_count": 13,
+  "preview_stats": [
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-01.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        210.2,
+        214.0,
+        224.3
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-02.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        241.5,
+        243.7,
+        245.8
+      ],
+      "extrema": [
+        [
+          23,
+          246
+        ],
+        [
+          32,
+          248
+        ],
+        [
+          42,
+          250
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-03.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        242.5,
+        245.2,
+        247.4
+      ],
+      "extrema": [
+        [
+          23,
+          246
+        ],
+        [
+          32,
+          248
+        ],
+        [
+          42,
+          250
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-04.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        232.4,
+        234.6,
+        234.5
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-05.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        239.1,
+        240.5,
+        241.6
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-06.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        240.1,
+        242.8,
+        245.0
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-07.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        240.2,
+        241.1,
+        241.0
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-08.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        241.8,
+        244.2,
+        246.4
+      ],
+      "extrema": [
+        [
+          23,
+          246
+        ],
+        [
+          32,
+          248
+        ],
+        [
+          42,
+          250
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-09.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        240.9,
+        242.2,
+        243.8
+      ],
+      "extrema": [
+        [
+          0,
+          246
+        ],
+        [
+          0,
+          248
+        ],
+        [
+          0,
+          250
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-10.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        227.8,
+        231.1,
+        229.7
+      ],
+      "extrema": [
+        [
+          0,
+          246
+        ],
+        [
+          0,
+          248
+        ],
+        [
+          0,
+          250
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-11.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        193.3,
+        195.3,
+        208.3
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-12.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        237.9,
+        239.7,
+        241.8
+      ],
+      "extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "file": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\slide-13.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "mean": [
+        242.3,
+        244.6,
+        246.8
+      ],
+      "extrema": [
+        [
+          23,
+          246
+        ],
+        [
+          32,
+          248
+        ],
+        [
+          42,
+          250
+        ]
+      ]
+    }
+  ],
+  "montage": "D:\\ultralytics-main\\defense_ppt_work\\deck\\scratch\\previews\\montage.jpg",
+  "pptx": "D:\\ultralytics-main\\defense_ppt_work\\deck\\output\\output.pptx"
+}

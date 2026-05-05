@@ -1,0 +1,38 @@
+{
+  "workspace": "D:\\ultralytics-main\\defense_ppt_work\\deck",
+  "pptx": "D:\\ultralytics-main\\defense_ppt_work\\deck\\output\\output.pptx",
+  "checks": {
+    "pptx_package": {
+      "slide_count": 13,
+      "media_count": 9,
+      "chart_count": 2,
+      "zero_byte_media": [
+        "ppt/media/image.jpeg",
+        "ppt/media/image.png",
+        "ppt/media/image2.jpeg",
+        "ppt/media/image3.jpeg",
+        "ppt/media/image2.png",
+        "ppt/media/image3.png",
+        "ppt/media/image4.png",
+        "ppt/media/image4.jpeg",
+        "ppt/media/image5.png"
+      ],
+      "invalid_png_media": [],
+      "placeholder_text": [],
+      "debug_line_colors": [],
+      "slide_numbers": [],
+      "warnings": [],
+      "failures": [
+        "PPTX contains zero-byte media parts: ppt/media/image.jpeg, ppt/media/image.png, ppt/media/image2.jpeg, ppt/media/image3.jpeg, ppt/media/image2.png, ppt/media/image3.png, ppt/media/image4.png, ppt/media/image4.jpeg, ppt/media/image5.png"
+      ]
+    },
+    "output_hygiene": {
+      "output_dir": "D:\\ultralytics-main\\defense_ppt_work\\deck\\output",
+      "unexpected_files": []
+    }
+  },
+  "failures": [
+    "PPTX contains zero-byte media parts: ppt/media/image.jpeg, ppt/media/image.png, ppt/media/image2.jpeg, ppt/media/image3.jpeg, ppt/media/image2.png, ppt/media/image3.png, ppt/media/image4.png, ppt/media/image4.jpeg, ppt/media/image5.png"
+  ],
+  "warnings": []
+}

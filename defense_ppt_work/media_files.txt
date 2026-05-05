@@ -1,0 +1,10 @@
+D:\ultralytics-main\defense_ppt_work\media\media
+D:\ultralytics-main\defense_ppt_work\media\image1.png
+D:\ultralytics-main\defense_ppt_work\media\image10.png
+D:\ultralytics-main\defense_ppt_work\media\image2.jpeg
+D:\ultralytics-main\defense_ppt_work\media\image3.png
+D:\ultralytics-main\defense_ppt_work\media\image4.jpeg
+D:\ultralytics-main\defense_ppt_work\media\image5.png
+D:\ultralytics-main\defense_ppt_work\media\image6.png
+D:\ultralytics-main\defense_ppt_work\media\image8.png
+D:\ultralytics-main\defense_ppt_work\media\image9.jpeg

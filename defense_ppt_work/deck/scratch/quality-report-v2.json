@@ -1,0 +1,14 @@
+{
+  "workspace": "D:\\ultralytics-main\\defense_ppt_work\\deck",
+  "pptx": "D:\\ultralytics-main\\defense_ppt_work\\deck\\output\\neuroLite_yolo_defense_v2.pptx",
+  "checks": {
+    "output_hygiene": {
+      "output_dir": "D:\\ultralytics-main\\defense_ppt_work\\deck\\output",
+      "unexpected_files": []
+    }
+  },
+  "failures": [
+    "PPTX package inspection failed: unzip -Z1 D:\\ultralytics-main\\defense_ppt_work\\deck\\output\\neuroLite_yolo_defense_v2.pptx failed"
+  ],
+  "warnings": []
+}
